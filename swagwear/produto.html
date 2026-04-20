@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- permite acentos e caracteres especiais -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ajuda o site a ficar bom no celular -->
+
+  <title>Produto - SwagWear</title>
+  <!-- nome da aba do navegador -->
+
+  <link rel="stylesheet" href="style.css">
+  <!-- conecta com o CSS principal do projeto -->
+</head>
+
+<body>
+
+  <header class="navbar">
+    <!-- navbar do topo -->
+
+    <h2>SWAGWEAR</h2>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="loja.html">Loja</a>
+      <a href="entrar.html">Entrar</a>
+      <a href="cadastro.html">Conta</a>
+    </nav>
+  </header>
+
+  <section class="produto-page">
+    <!-- seção principal da página do produto -->
+
+    <div class="produto-imagem-box">
+      <!-- lado esquerdo: imagem grande -->
+
+      <img id="produtoImagem" src="" alt="Produto selecionado">
+      <!-- a imagem será preenchida pelo JavaScript -->
+    </div>
+
+    <div class="produto-detalhes">
+      <!-- lado direito: informações do produto -->
+
+      <p class="produto-tag">SWAGWEAR DROP</p>
+      <!-- etiqueta pequena acima do nome -->
+
+      <h1 id="produtoNome">Nome do Produto</h1>
+      <!-- nome do produto -->
+
+      <p id="produtoPreco" class="produto-preco">R$ 0</p>
+      <!-- preço do produto -->
+
+      <p class="produto-descricao">
+        <!-- descrição fixa por enquanto -->
+        Peça com estética streetwear contemporânea, caimento forte e presença visual marcante.
+        Ideal para compor looks urbanos, modernos e autênticos.
+      </p>
+
+      <div class="produto-tamanhos">
+        <!-- bloco dos tamanhos -->
+
+        <h3>Tamanhos</h3>
+
+        <div class="tamanhos-lista">
+          <!-- botões de tamanho -->
+
+          <button type="button" class="tamanho-btn">P</button>
+          <button type="button" class="tamanho-btn">M</button>
+          <button type="button" class="tamanho-btn">G</button>
+          <button type="button" class="tamanho-btn">GG</button>
+        </div>
+      </div>
+
+      <a id="btnComprar" class="btn-comprar" href="#">
+        Comprar agora
+      </a>
+      <!-- botão que vai levar para produto.html com os mesmos dados -->
+    </div>
+  </section>
+
+  <section class="produto-info-extra">
+    <!-- seção inferior com especificações -->
+
+    <div class="info-extra-box">
+      <h2>Especificações</h2>
+
+      <ul class="lista-info">
+        <li>Modelagem: oversized / streetwear</li>
+        <li>Tecido: algodão premium</li>
+        <li>Estilo: urbano contemporâneo</li>
+        <li>Indicação: uso casual, rolê, lifestyle</li>
+      </ul>
+    </div>
+
+    <div class="info-extra-box">
+      <h2>Guia de Tamanhos</h2>
+
+      <ul class="lista-info">
+        <li>P → caimento mais ajustado</li>
+        <li>M → equilíbrio entre conforto e estilo</li>
+        <li>G → visual mais solto</li>
+        <li>GG → oversized forte</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="relacionados">
+    <!-- seção de produtos parecidos -->
+
+    <div class="titulo-linha">
+      <!-- título + setas do carrossel -->
+
+      <div>
+        <h2>Você também pode curtir</h2>
+        <p>Mais peças no estilo da SwagWear</p>
+      </div>
+
+      <div class="botoes-carrossel">
+        <button class="seta" onclick="rolarRelacionadosEsquerda()">←</button>
+        <button class="seta" onclick="rolarRelacionadosDireita()">→</button>
+      </div>
+    </div>
+
+    <div class="carrossel-wrapper">
+      <!-- área visível do carrossel -->
+
+      <div class="carrossel" id="carrosselRelacionados">
+        <!-- trilho que vai deslizar -->
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80" alt="Hoodie Urban Grey">
+          <div class="info">
+            <span class="categoria">Blusa</span>
+            <h3>Urban Grey Hoodie</h3>
+            <p>R$ 229</p>
+
+            <a
+              class="btn-card"
+              href="produto.html?nome=Urban%20Grey%20Hoodie&preco=229&imagem=https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format%26fit=crop%26w=800%26q=80"
+            >
+              Ver mais
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80" alt="Baggy Void Pants">
+          <div class="info">
+            <span class="categoria">Calça</span>
+            <h3>Baggy Void Pants</h3>
+            <p>R$ 199</p>
+
+            <a
+              class="btn-card"
+              href="produto.html?nome=Baggy%20Void%20Pants&preco=199&imagem=https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format%26fit=crop%26w=800%26q=80"
+            >
+              Ver mais
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80" alt="Neon Code Tee">
+          <div class="info">
+            <span class="categoria">Blusa</span>
+            <h3>Neon Code Tee</h3>
+            <p>R$ 129</p>
+
+            <a
+              class="btn-card"
+              href="produto.html?nome=Neon%20Code%20Tee&preco=129&imagem=https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format%26fit=crop%26w=800%26q=80"
+            >
+              Ver mais
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1506629905607-d405b7a10db9?auto=format&fit=crop&w=800&q=80" alt="Future Cargo Black">
+          <div class="info">
+            <span class="categoria">Calça</span>
+            <h3>Future Cargo Black</h3>
+            <p>R$ 229</p>
+
+            <a
+              class="btn-card"
+              href="produto.html?nome=Future%20Cargo%20Black&preco=229&imagem=https://images.unsplash.com/photo-1506629905607-d405b7a10db9?auto=format%26fit=crop%26w=800%26q=80"
+            >
+              Ver mais
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="Raw Sand Tee">
+          <div class="info">
+            <span class="categoria">Blusa</span>
+            <h3>Raw Sand Tee</h3>
+            <p>R$ 99</p>
+
+            <a
+              class="btn-card"
+              href="produto.html?nome=Raw%20Sand%20Tee&preco=99&imagem=https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format%26fit=crop%26w=800%26q=80"
+            >
+              Ver mais
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    /* lê os dados da URL */
+    const params = new URLSearchParams(window.location.search);
+    /* isso pega tudo o que veio depois do ? */
+
+    const nome = params.get("nome");
+    /* pega o nome do produto */
+
+    const preco = params.get("preco");
+    /* pega o preço */
+
+    const imagem = params.get("imagem");
+    /* pega a imagem */
+
+    /* coloca os dados na tela */
+    document.getElementById("produtoNome").textContent = nome || "Produto SwagWear";
+    /* se vier nome, usa ele; se não vier, usa um padrão */
+
+    document.getElementById("produtoPreco").textContent = preco ? `R$ ${preco}` : "R$ 0";
+    /* se vier preço, mostra; senão mostra R$ 0 */
+
+    document.getElementById("produtoImagem").src = imagem || "";
+    /* mostra a imagem do produto */
+
+    /* prepara o botão comprar agora */
+    const btnComprar = document.getElementById("btnComprar");
+    /* pega o botão pelo id */
+
+    btnComprar.href = `produto.html?nome=${encodeURIComponent(nome || "Produto SwagWear")}&preco=${encodeURIComponent(preco || "0")}&imagem=${encodeURIComponent(imagem || "")}`;
+    /* leva os mesmos dados para a página de pagamento */
+
+    /* pega o carrossel de relacionados */
+    const carrosselRelacionados = document.getElementById("carrosselRelacionados");
+
+    function animarScrollRelacionados(distancia) {
+      /* posição inicial do scroll horizontal */
+      const inicio = carrosselRelacionados.scrollLeft;
+
+      /* tempo total da animação */
+      const duracao = 500;
+      /* maior = mais suave */
+
+      let startTime = null;
+
+      function animacao(currentTime) {
+        if (!startTime) startTime = currentTime;
+
+        const tempoPassado = currentTime - startTime;
+        /* calcula quanto tempo passou */
+
+        const progresso = Math.min(tempoPassado / duracao, 1);
+        /* mantém o progresso entre 0 e 1 */
+
+        const ease = 1 - Math.pow(1 - progresso, 3);
+        /* cria um efeito mais suave no final */
+
+        carrosselRelacionados.scrollLeft = inicio + distancia * ease;
+        /* move o carrossel */
+
+        if (tempoPassado < duracao) {
+          requestAnimationFrame(animacao);
+          /* continua animando até terminar */
+        }
+      }
+
+      requestAnimationFrame(animacao);
+      /* começa a animação */
+    }
+
+    function rolarRelacionadosDireita() {
+      animarScrollRelacionados(320);
+      /* anda para a direita */
+    }
+
+    function rolarRelacionadosEsquerda() {
+      animarScrollRelacionados(-320);
+      /* anda para a esquerda */
+    }
+  </script>
+
+</body>
+</html>
+
+
